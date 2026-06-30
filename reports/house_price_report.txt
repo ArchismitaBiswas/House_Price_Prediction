@@ -1,0 +1,11 @@
+HOUSE PRICE PREDICTION REPORT
+
+Dataset Size: 5000
+
+Model Performance
+
+Linear Regression R² : 0.979
+Decision Tree R² : 0.974
+Random Forest R² : 0.990
+
+Best Model : Random Forest
